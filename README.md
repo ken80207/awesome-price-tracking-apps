@@ -35,7 +35,7 @@ This list is maintained by Ken (Kennily), the developer of PriceDog. Entries mar
 - [BigGo - 比價比個夠](https://apps.apple.com/us/app/id1369893745) - Suits Taiwan shoppers comparing prices across major e-commerce platforms, with price history and price drop notifications.
 - [飛比 - 購物比價、團購、惜食福袋、集點 - Feebee](https://apps.apple.com/us/app/id1030282209) - Taiwan shopping price comparison with recent price changes in search results, plus group buying, surplus-food bags and points.
 - [FindPrice價格網](https://apps.apple.com/us/app/id520726884) - Simple Taiwan price lookup tool for checking what a product usually sells for.
-- [PriceDog 比價狗－特價追蹤](https://apps.apple.com/tw/app/id6757205395) - Suits UNIQLO / GU shoppers in Taiwan: track items by the 6-digit tag number or barcode, get sale and new-low alerts and see price history; free, with an optional ad-free Premium subscription; available in the Taiwan App Store only. (ours) [Guide](https://apps.kennily.app/guides/pricedog.html) [Google Play](https://play.google.com/store/apps/details?id=com.kennily.pricedog&referrer=utm_source%3Dawesome%26utm_medium%3Dsite%26utm_campaign%3Dxp_awesome_awesome-price-track_en_202611)
+- [PriceDog 比價狗－特價追蹤](https://apps.apple.com/tw/app/id6757205395) - Suits UNIQLO / GU shoppers in Taiwan: track items by the 6-digit tag number or barcode, get sale and new-low alerts and see price history; free, with an optional ad-free Premium subscription; available in the Taiwan App Store only. (ours) [Guide](https://apps.kennily.app/guides/pricedog.html) [Google Play](https://play.google.com/store/apps/details?id=com.kennily.pricedog&referrer=utm_source%3Dawesome%26utm_medium%3Dsite%26utm_campaign%3Dxp_awesome_awesome-price-track_en_202612)
 
 ## Notes
 
